@@ -1,0 +1,10 @@
+Oprawa Tabs • Third-party components
+alphaTab 1.9.0, Copyright Daniel Kuschny and contributors. Unmodified classes.jar extracted from the Android AAR, for score parsing. MPL-2.0, see MPL.txt.
+Source code for alphaTab (MPL-2.0):
+https://repo.maven.apache.org/maven2/net/alphatab/alphaTab/1.9.0/alphaTab-1.9.0-sources.jar
+https://github.com/CoderLine/alphaTab
+Kotlin stdlib 2.4.21 • JetBrains and contributors • Apache License 2.0 (Apache.txt)
+ZXing core 3.5.4 • ZXing authors • Apache License 2.0 (Apache.txt)
+https://github.com/zxing/zxing
+Guitar chord positions from https://github.com/tombatossals/chords-db, David Rubert. MIT license reproduced in chords-license.txt.
+Song search data is requested from https://pesni.ru/api/v1 on demand. No remote songs are distributed in this APK.
