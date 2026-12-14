@@ -2,7 +2,9 @@
 
 Гитара на большом экране. Возьмите в руки инструмент, выберите партию с пульта и повторяйте нужные такты в своём темпе.
 
-[Скачать APK для Android TV](https://github.com/oprawa228-hub/oprawa-tabs/releases/download/v0.1.0-preview.1/Oprawa-Tabs-0.1.0-preview.1.apk) · [Все выпуски](https://github.com/oprawa228-hub/oprawa-tabs/releases) · [Пример звучания](media/Night-Train.mp3)
+[Скачать APK для Android TV](https://github.com/oprawa228-hub/oprawa-tabs/releases/download/v0.1.0-preview.2/Oprawa-Tabs-0.1.0-preview.2.apk) · [Все выпуски](https://github.com/oprawa228-hub/oprawa-tabs/releases) · [Пример звучания](media/Night-Train.mp3)
+
+Ноты, линии табулатуры и надписи на Google TV Streamer теперь рисуются в 3840 × 2160, когда приставка выводит 4K и Android выделяет приложению окно 1920 × 1080. Размер элементов и управление с пульта сохраняются. На других моделях и при недоступности 4K используется обычный режим.
 
 ![Главная Oprawa Tabs](media/home.jpg)
 
@@ -43,6 +45,6 @@
 
 ## Компоненты и проверка
 
-[alphaTab 1.9.0](https://github.com/CoderLine/alphaTab) читает партитуры. [Исходники используемой версии alphaTab](https://repo.maven.apache.org/maven2/net/alphatab/alphaTab/1.9.0/alphaTab-1.9.0-sources.jar) доступны по MPL 2.0. Аппликатуры взяты из [chords-db](https://github.com/tombatossals/chords-db), QR-код строит [ZXing](https://github.com/zxing/zxing). [Лицензии](licenses/NOTICE.txt) · [Проверки Preview 1](CHECKS.md)
+[alphaTab 1.9.0](https://github.com/CoderLine/alphaTab) читает партитуры. [Исходники используемой версии alphaTab](https://repo.maven.apache.org/maven2/net/alphatab/alphaTab/1.9.0/alphaTab-1.9.0-sources.jar) доступны по MPL 2.0. Аппликатуры взяты из [chords-db](https://github.com/tombatossals/chords-db), QR-код строит [ZXing](https://github.com/zxing/zxing). [Лицензии](licenses/NOTICE.txt) · [Проверки Preview 2](CHECKS.md)
 
 В этом репозитории размещены выпуски, примеры и документация. Пакет приложения `tv.oprawa.tabs`.
