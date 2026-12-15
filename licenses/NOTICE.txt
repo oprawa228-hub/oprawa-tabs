@@ -8,3 +8,6 @@ ZXing core 3.5.4 • ZXing authors • Apache License 2.0 (Apache.txt)
 https://github.com/zxing/zxing
 Guitar chord positions from https://github.com/tombatossals/chords-db, David Rubert. MIT license reproduced in chords-license.txt.
 Song search data is requested from https://pesni.ru/api/v1 on demand. No remote songs are distributed in this APK.
+
+Instrument samples • GeneralUser GS 2.0.3 • S. Christian Collins.
+See GeneralUser-GS.txt for the license and ATTRIBUTION.txt for the source and modifications.
